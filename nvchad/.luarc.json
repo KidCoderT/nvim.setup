@@ -1,0 +1,13 @@
+{
+  "runtime.version": "LuaJIT",
+  "diagnostics.globals": ["vim", "Snacks"],
+  "workspace.checkThirdParty": false,
+  "workspace.library": [
+    "C:/tools/neovim/nvim-win64/share/nvim/runtime/lua",
+    "C:/Users/tejas_uvx2fi9/AppData/Local/nvim-chad-data/lazy/ui/nvchad_types",
+    "C:/Users/tejas_uvx2fi9/AppData/Local/nvim-chad-data/lazy/lazy.nvim/lua/lazy",
+    "C:/Users/tejas_uvx2fi9/AppData/Local/nvim-chad-data/lazy/snacks.nvim",
+    "C:/Users/tejas_uvx2fi9/AppData/Local/nvim-chad-data/lazy/lean.nvim",
+    "${3rd}/luv/library"
+  ]
+}
