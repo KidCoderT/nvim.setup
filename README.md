@@ -45,6 +45,13 @@ Plugin data lives in the `-data` folders, outside the repo. Git never sees it.
 
 The shell profile entries are only shortcuts. Once `bin` is on PATH, the `.cmd` files are enough on their own.
 
+Copies of those shell snippets live in `bin\` if you want them:
+
+| File | For | How to use |
+|---|---|---|
+| `bin\aliases.ps1` | PowerShell, Cmder PowerShell tab | add `. "$env:LOCALAPPDATA\nvim-configs\bin\aliases.ps1"` to `$PROFILE` or `user_profile.ps1` |
+| `bin\aliases.doskey` | cmd, Cmder cmd tab | paste the lines into `user_aliases.cmd`, or run `doskey /macrofile=...\bin\aliases.doskey` |
+
 ## Setting up a new machine
 
 ```powershell

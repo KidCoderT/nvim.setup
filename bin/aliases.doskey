@@ -1,0 +1,8 @@
+;= Optional doskey versions of lv / chad / nvchad, for cmd and Cmder's cmd tab.
+;= You don't need these if bin\ is on PATH, because the .cmd files already work in cmd.
+;=
+;= Cmder: paste the lines below into %CMDER_ROOT%\config\user_aliases.cmd
+;= Plain cmd: doskey /macrofile="%LOCALAPPDATA%\nvim-configs\bin\aliases.doskey"
+lv=set "NVIM_APPNAME=" $T nvim $*
+chad=set "NVIM_APPNAME=nvim-chad" $T nvim $* $T set "NVIM_APPNAME="
+nvchad=set "NVIM_APPNAME=nvim-chad" $T nvim $* $T set "NVIM_APPNAME="
