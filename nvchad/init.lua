@@ -21,6 +21,8 @@ end
 
 vim.opt.rtp:prepend(lazypath)
 
+require "errorlog" -- must run before plugins: wraps the default vim.notify
+
 local lazy_config = require "configs.lazy"
 
 -- load plugins

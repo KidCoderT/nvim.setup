@@ -6,7 +6,7 @@
 local M = {}
 
 M.base46 = {
-  theme = "rosepine",
+  theme = "ayu_dark",
   transparency = true,
 
   -- hl_override = {

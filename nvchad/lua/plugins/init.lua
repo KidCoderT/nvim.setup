@@ -47,6 +47,7 @@ return {
       require("nvim-treesitter").install {
         "lua", "luadoc", "printf", "vim", "vimdoc",
         "html", "css",
+        "go", "gomod", "gowork",
         "markdown", "markdown_inline", "latex",
       }
       vim.api.nvim_create_autocmd("FileType", {
